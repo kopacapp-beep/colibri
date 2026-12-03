@@ -15,6 +15,71 @@ base class with a static `WndProc`, `PAINT_BEGIN`/`PAINT_END` double-buffered
 painting, `S(x)`/`SF(x)` DPI scaling, the shared palette and drawing tools
 (`RR`, `Ln`, `DT`, `DTC`, `Fit`, `DrawFocusRing`).
 
+## Screenshots
+
+The windows as they ship, in the dark theme this PC runs.
+
+### Sign in
+
+<img src="docs/screenshots/login.png" alt="Sign in window" width="430">
+
+The console stays closed until an account signs in: a local account (an email and
+a password kept on this PC, PBKDF2-HMAC-SHA256 in a sealed store) or Google /
+Microsoft through the browser. **Keep me signed in on this PC** puts the
+password in Credential Manager, never in a file.
+
+### Dashboard
+
+<img src="docs/screenshots/dashboard.png" alt="Dashboard page" width="880">
+
+Engine state, the model being served, how many models the library holds and how
+much disk they use, quick actions to start the engine, open the chat UI, open the
+models folder or go to the catalog — and an activity line naming what the console
+last did.
+
+### Models
+
+<img src="docs/screenshots/models.png" alt="Models page" width="880">
+
+Every model in the library folders: family, path and size, with **in use** on the
+one the engine is serving. The buttons add a folder, move or link a model in,
+move, delete or reveal it, and choose which model the engine serves.
+
+### Catalog
+
+<img src="docs/screenshots/catalog.png" alt="Catalog page" width="880">
+
+`coli setup --list` for this machine: each model that fits the RAM, with its size,
+an estimated speed and a **recommended** or **fits** pill. The filter narrows by
+name, id or family; **Download** fetches the selected model into the folder named
+at the bottom of the page.
+
+### Server
+
+<img src="docs/screenshots/server.png" alt="Server page" width="880">
+
+The gateway: the model picker, the port, the GPU switch, Start / Stop and Chat UI.
+While it runs the bar names the address and the OpenAI base URL, and the engine
+log below is read live, filterable and copyable.
+
+### Agents
+
+<img src="docs/screenshots/agents.png" alt="Agents page" width="880">
+
+On the left, the coding agents installed on this machine, as colibri's
+`agents.py` reports them (ready, or **cannot connect yet**). On the right, the
+sub-agents planned against the running model — model, device, capabilities and
+state — with their transcript, an assignment box and a **Launch** button that
+opens the agent pointed at the gateway.
+
+### Settings
+
+<img src="docs/screenshots/settings.png" alt="Settings page" width="880">
+
+The account (change password, sign out, remove from this PC), the python
+launcher, the colibri folder and the default port, the library folders new
+downloads go into, and `Doctor`, which checks a model's files without loading it.
+
 ## Working on this tree
 
 Build `Release|x64` and `Debug|x64` with `msbuild KOPAC-colibry-gui.sln`, as
