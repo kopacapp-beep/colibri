@@ -21,7 +21,7 @@ The windows as they ship, in the dark theme this PC runs.
 
 ### Sign in
 
-<img src="docs/screenshots/login.png" alt="Sign in window" width="430">
+<img src="docs/images/login.png" alt="Sign in window" width="430">
 
 The console stays closed until an account signs in: a local account (an email and
 a password kept on this PC, PBKDF2-HMAC-SHA256 in a sealed store) or Google /
@@ -30,7 +30,7 @@ password in Credential Manager, never in a file.
 
 ### Dashboard
 
-<img src="docs/screenshots/dashboard.png" alt="Dashboard page" width="880">
+<img src="docs/images/dashboard.png" alt="Dashboard page" width="880">
 
 Engine state, the model being served, how many models the library holds and how
 much disk they use, quick actions to start the engine, open the chat UI, open the
@@ -39,7 +39,7 @@ last did.
 
 ### Models
 
-<img src="docs/screenshots/models.png" alt="Models page" width="880">
+<img src="docs/images/models.png" alt="Models page" width="880">
 
 Every model in the library folders: family, path and size, with **in use** on the
 one the engine is serving. The buttons add a folder, move or link a model in,
@@ -47,7 +47,7 @@ move, delete or reveal it, and choose which model the engine serves.
 
 ### Catalog
 
-<img src="docs/screenshots/catalog.png" alt="Catalog page" width="880">
+<img src="docs/images/catalog.png" alt="Catalog page" width="880">
 
 `coli setup --list` for this machine: each model that fits the RAM, with its size,
 an estimated speed and a **recommended** or **fits** pill. The filter narrows by
@@ -56,7 +56,7 @@ at the bottom of the page.
 
 ### Server
 
-<img src="docs/screenshots/server.png" alt="Server page" width="880">
+<img src="docs/images/server.png" alt="Server page" width="880">
 
 The gateway: the model picker, the port, the GPU switch, Start / Stop and Chat UI.
 While it runs the bar names the address and the OpenAI base URL, and the engine
@@ -64,7 +64,7 @@ log below is read live, filterable and copyable.
 
 ### Agents
 
-<img src="docs/screenshots/agents.png" alt="Agents page" width="880">
+<img src="docs/images/agents.png" alt="Agents page" width="880">
 
 On the left, the coding agents installed on this machine, as colibri's
 `agents.py` reports them (ready, or **cannot connect yet**). On the right, the
@@ -74,7 +74,7 @@ opens the agent pointed at the gateway.
 
 ### Settings
 
-<img src="docs/screenshots/settings.png" alt="Settings page" width="880">
+<img src="docs/images/settings.png" alt="Settings page" width="880">
 
 The account (change password, sign out, remove from this PC), the python
 launcher, the colibri folder and the default port, the library folders new
