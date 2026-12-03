@@ -1,6 +1,6 @@
 # KOPAC colibry — native Win32 console for colibri
 
-A single native Windows window that drives [colibri](../colibri-main): it lists the
+A single native Windows window that drives [colibri](https://github.com/JustVugg/colibri): it lists the
 models on this machine, adds, moves, links, deletes and downloads them, starts and
 stops the engine, switches the model it serves, and launches a coding agent already
 pointed at the gateway.
@@ -17,23 +17,12 @@ painting, `S(x)`/`SF(x)` DPI scaling, the shared palette and drawing tools
 
 ## Working on this tree
 
-This folder is the one source tree. In the workspace, `..\Stable` is a clean
-mirror written by the driver; never edit it. From the workspace root:
+Build `Release|x64` and `Debug|x64` with `msbuild KOPAC-colibry-gui.sln`, as
+described under [Build](#build).
 
-```bat
-tools\kopac.cmd build       :: Release|x64 and Debug|x64
-tools\kopac.cmd test        :: the headless regression suite
-tools\kopac.cmd sync        :: build, test, mirror to Stable, commit
-tools\kopac.cmd verify      :: version, project, publish and leftover audit
-```
-
-A published copy of this folder is built with `msbuild` as described under
-[Build](#build); the driver itself stays in the workspace.
-
-Conventions: [docs/CONVENTIONS.md](docs/CONVENTIONS.md). Module map, threads and
-data on disk: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). What changed per
-release: [CHANGELOG.md](CHANGELOG.md). Ground rules:
-[CONTRIBUTING.md](CONTRIBUTING.md).
+Module map, threads and data on disk:
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). What changed per release:
+[CHANGELOG.md](CHANGELOG.md).
 
 ## Brand and sign-in
 
