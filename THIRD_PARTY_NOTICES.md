@@ -2,11 +2,13 @@
 
 ## colibri
 
-The console is a front end for [colibri](../colibri-main), the inference engine
-in this workspace. It is **not linked and not bundled**: every interaction is a
-process (`coli ... --json`) or an HTTP request to the gateway that process
-serves. colibri is (c) 2026 Vincenzo Fornaro, licensed under the Apache License
-2.0 — see `..\colibri-main\LICENSE` and `..\colibri-main\NOTICE`.
+The console is a front end for [colibri](https://github.com/JustVugg/colibri),
+the inference engine it drives. It is **not linked and not bundled**: every
+interaction is a process (`coli ... --json`) or an HTTP request to the gateway
+that process serves. colibri is (c) 2026 Vincenzo Fornaro, licensed under the
+Apache License 2.0 — see its
+[LICENSE](https://github.com/JustVugg/colibri/blob/main/LICENSE) and
+[NOTICE](https://github.com/JustVugg/colibri/blob/main/NOTICE).
 
 A distributed copy of this console therefore does not contain colibri code, but
 it does expect a colibri checkout to be pointed at in Settings.
