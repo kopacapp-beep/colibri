@@ -1,0 +1,37 @@
+#include <winver.h>   // VS_VERSION_INFO lives here; without it the block is just a name
+#include "resource.h"
+#include "version.h"   // FILEVERSION and the strings both come from here
+
+IDI_APP ICON "res/kopac-colibry.ico"
+
+// Explorer, Apps & Features and the installer all read this block, so the version
+// a user sees is the version of the binary they installed. Bump all four numbers
+// together when you ship.
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION KOPAC_VERSION_MAJOR,KOPAC_VERSION_MINOR,KOPAC_VERSION_PATCH,KOPAC_VERSION_BUILD
+ PRODUCTVERSION KOPAC_VERSION_MAJOR,KOPAC_VERSION_MINOR,KOPAC_VERSION_PATCH,KOPAC_VERSION_BUILD
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "KOPAC"
+            VALUE "FileDescription", "KOPAC colibry console"
+            VALUE "FileVersion", KOPAC_VERSION_A
+            VALUE "InternalName", "KOPAC-colibry-gui"
+            VALUE "LegalCopyright", "KOPAC"
+            VALUE "OriginalFilename", "KOPAC-colibry-gui.exe"
+            VALUE "ProductName", "KOPAC colibry"
+            VALUE "ProductVersion", KOPAC_VERSION_A
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

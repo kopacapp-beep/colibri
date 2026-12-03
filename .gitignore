@@ -1,0 +1,46 @@
+# Build output
+
+Debug/
+Release/
+bin/
+obj/
+out/
+x64/
+Win32/
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.idb
+*.res
+*.aps
+*.binlog
+*.tlog
+
+# Visual Studio user state
+
+.vs/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+ipch/
+
+# Scratch files: leading underscore, or a local note. The underscore is also how the
+# shared helper scripts in tools/ are named (_stray.ps1, _store.ps1); the window checks
+# dot-source them, so a clone without them cannot run a check at all.
+
+_*
+!tools/_*.ps1
+*.local
+*.log
+
+# Screenshots taken by the window checks
+
+screenshots/

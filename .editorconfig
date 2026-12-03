@@ -1,0 +1,23 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.{h,hpp,cpp,cxx}]
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+
+[*.{vcxproj,filters,rc}]
+indent_style = space
+indent_size = 2
+
+# The line endings .gitattributes checks these out with, so an editor and git agree.
+[*.{sln,vcxproj,filters,rc,cmd,ps1}]
+end_of_line = crlf
+
+[*.ps1]
+indent_style = space
+indent_size = 4
