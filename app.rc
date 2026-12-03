@@ -24,7 +24,7 @@ BEGIN
             VALUE "FileDescription", "KOPAC colibry console"
             VALUE "FileVersion", KOPAC_VERSION_A
             VALUE "InternalName", "KOPAC-colibry-gui"
-            VALUE "LegalCopyright", "KOPAC"
+            VALUE "LegalCopyright", "Copyright 2026 Vane Karamitrov"
             VALUE "OriginalFilename", "KOPAC-colibry-gui.exe"
             VALUE "ProductName", "KOPAC colibry"
             VALUE "ProductVersion", KOPAC_VERSION_A

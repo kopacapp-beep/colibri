@@ -1,5 +1,5 @@
 KOPAC colibry console
-Copyright 2026 Vincenzo Fornaro
+Copyright 2026 Vane Karamitrov
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -14,5 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 This console is a front end for colibri and contains no colibri code: the engine
-is a separate program under its own license, https://github.com/JustVugg/colibri.
-Everything else it stands on is listed in THIRD_PARTY_NOTICES.md.
+is a separate program by Vincenzo Fornaro, under its own Apache 2.0 license,
+https://github.com/JustVugg/colibri. Everything else it stands on is listed in
+THIRD_PARTY_NOTICES.md.

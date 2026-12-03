@@ -955,7 +955,8 @@ your own backend — the page code only talks to those two headers.
 
 ## License
 
-The console is Copyright 2026 Vincenzo Fornaro and licensed under the Apache
+The console is Copyright 2026 Vane Karamitrov and licensed under the Apache
 License 2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE). It contains no colibri
-code; the engine it drives is a separate program with its own license, and
+code; the engine it drives is a separate program by Vincenzo Fornaro, with its
+own license, and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) says what else is involved.
